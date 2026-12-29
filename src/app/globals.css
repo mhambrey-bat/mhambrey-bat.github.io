@@ -1,0 +1,253 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #f9f9f9;
+    color: #1b1b1b;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Tabular numerals for dockets, years, statutory references, KPIs, and phone lines */
+  .font-mono,
+  [data-tabular-nums="true"] {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Restrained Editorial Motion Keyframes */
+@keyframes editorialFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes editorialRuleDraw {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes editorialPanelIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Pure Logo Triptych Signature Animations */
+@keyframes triptychDraw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes triptychFrameIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes triptychScaleFade {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes triptychPanSettle {
+  0% {
+    opacity: 0;
+    transform: translateY(-12px) rotate(0deg);
+  }
+  32% {
+    opacity: 1;
+    transform: translateY(0px) rotate(2.6deg);
+  }
+  62% {
+    transform: translateY(0px) rotate(-1.3deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0px) rotate(0deg);
+  }
+}
+
+@keyframes triptychPanSettleRight {
+  0% {
+    opacity: 0;
+    transform: translateY(-12px) rotate(0deg);
+  }
+  32% {
+    opacity: 1;
+    transform: translateY(0px) rotate(-2.6deg);
+  }
+  62% {
+    transform: translateY(0px) rotate(1.3deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0px) rotate(0deg);
+  }
+}
+
+@keyframes hexRingPulse {
+  0% {
+    transform: scale(0.86);
+    opacity: 0.55;
+  }
+  65% {
+    transform: scale(1.28);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.28);
+    opacity: 0;
+  }
+}
+
+@keyframes shaftScan {
+  0% {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.85;
+  }
+  80% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(520px);
+    opacity: 0;
+  }
+}
+
+@keyframes ambientGlowBreathe {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+/* Custom sharp monochrome focus indicators & animation helpers */
+@layer utilities {
+  .editorial-focus {
+    @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary;
+  }
+
+  .editorial-focus-dark {
+    @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary;
+  }
+
+  .animate-editorial-up {
+    animation: editorialFadeUp 460ms cubic-bezier(0.2, 0, 0, 1) both;
+  }
+
+  .animate-editorial-rule {
+    transform-origin: left center;
+    animation: editorialRuleDraw 560ms cubic-bezier(0.2, 0, 0, 1) both;
+  }
+
+  .animate-editorial-panel {
+    animation: editorialPanelIn 280ms cubic-bezier(0.2, 0, 0, 1) both;
+  }
+
+  .triptych-stage-enter {
+    animation: triptychFrameIn 640ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .triptych-draw {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: triptychDraw 780ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  .triptych-dot-pop {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: triptychScaleFade 360ms cubic-bezier(0.2, 0, 0, 1) both;
+  }
+
+  .triptych-pan-left {
+    transform-origin: 158px 466px;
+    animation: triptychPanSettle 1080ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .triptych-pan-right {
+    transform-origin: 742px 466px;
+    animation: triptychPanSettleRight 1080ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .triptych-hex-pulse {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: hexRingPulse 3.6s cubic-bezier(0.2, 0, 0, 1) infinite;
+  }
+
+  .triptych-shaft-scan {
+    animation: shaftScan 3.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  }
+
+  .ambient-dot-grid {
+    background-image: radial-gradient(rgba(0, 0, 0, 0.08) 1px, transparent 1px);
+    background-size: 28px 28px;
+    animation: ambientGlowBreathe 6s ease-in-out infinite;
+  }
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-editorial-up,
+  .animate-editorial-rule,
+  .animate-editorial-panel,
+  .triptych-stage-enter,
+  .triptych-draw,
+  .triptych-dot-pop,
+  .triptych-pan-left,
+  .triptych-pan-right,
+  .triptych-hex-pulse,
+  .triptych-shaft-scan,
+  .ambient-dot-grid {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+}
