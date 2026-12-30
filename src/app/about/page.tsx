@@ -183,10 +183,10 @@ export default function AboutPage() {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-lg">
             <div>
               <span className="font-mono text-label-sm uppercase tracking-wider text-light-on-surface-variant">
-                Leadership
+                Leadership &amp; Chambers
               </span>
               <h2 className="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface mt-gutter-xs">
-                Trial Partners
+                Our Team
               </h2>
             </div>
             <Link

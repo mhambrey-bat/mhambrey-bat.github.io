@@ -4,11 +4,12 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { siteContent } from "@/data/site-content";
 import { PageHeader } from "@/components/sections/page-header";
+import { ActionPlanBand } from "@/components/sections/action-plan-band";
 import { Reveal } from "@/components/ui/reveal";
 import { ScrollZoom } from "@/components/ui/scroll-zoom";
 
 export const metadata: Metadata = {
-  title: "Accused — Criminal Defense & Account Defreeze",
+  title: "Accused — Account De-Freezing & Lien Removal",
 };
 
 export default function AccusedPage() {
@@ -23,7 +24,7 @@ export default function AccusedPage() {
         metaTag={accusedPage.metaTag}
       />
 
-      {/* Core Defense Remedies */}
+      {/* Core Defense & De-Freezing Remedies */}
       <section className="overflow-x-clip bg-light-surface py-section-md lg:py-section-lg border-b-2 border-light-primary">
         <ScrollZoom mode="section" intensity={0.85}>
           <div className="max-w-editorial mx-auto px-page-margin-mobile lg:px-page-margin flex flex-col gap-gutter-xl">
@@ -31,7 +32,7 @@ export default function AccusedPage() {
               <div className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg border-b border-light-outline-variant pb-gutter-lg">
                 <div className="flex flex-col gap-gutter-xs">
                   <span className="font-mono text-label-sm uppercase tracking-wider text-light-on-surface-variant">
-                    General Criminal Law Section
+                    Scope of Work
                   </span>
                   <h2 className="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
                     {accusedPage.servicesHeading}
@@ -45,10 +46,10 @@ export default function AccusedPage() {
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-stretch">
               {accusedPage.services.map((service, idx) => (
-                <Reveal key={service.id} delay={idx * 75} variant="up" className="h-full">
+                <Reveal key={service.id} delay={idx * 70} variant="up" className="h-full">
                   <article
                     id={service.id}
-                    className="group h-full bg-light-surface-container-lowest border-2 border-light-primary p-gutter-lg lg:p-gutter-xl flex flex-col justify-between gap-gutter-lg transition-colors duration-200 hover:bg-light-surface-container-low/50 scroll-mt-24"
+                    className="group h-full bg-light-surface-container-lowest border-2 border-light-primary p-gutter-lg lg:p-gutter-xl flex flex-col justify-between gap-gutter-lg transition-colors duration-200 hover:bg-light-surface-container-low/50 scroll-mt-28"
                   >
                     <div className="flex flex-col gap-gutter-md">
                       <header className="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
@@ -84,12 +85,12 @@ export default function AccusedPage() {
                       </ul>
                     </div>
 
-                    <footer className="border-t border-light-outline-variant pt-gutter-md flex items-center justify-between gap-gutter-md">
+                    <footer className="border-t border-light-outline-variant pt-gutter-md">
                       <Link
                         href="/intake"
                         className="inline-flex items-center gap-gutter-sm font-body text-label-lg uppercase tracking-wider text-light-primary hover:underline underline-offset-4 editorial-focus"
                       >
-                        <span>Request {service.tag}</span>
+                        <span>Request Consultation</span>
                         <ArrowRight
                           size={15}
                           strokeWidth={1.75}
@@ -106,67 +107,18 @@ export default function AccusedPage() {
         </ScrollZoom>
       </section>
 
-      {/* Dark Charcoal Defense Strategy Protocol */}
-      <section className="overflow-x-clip bg-dark-surface text-dark-on-surface py-section-md lg:py-section-lg border-b-2 border-light-primary">
-        <ScrollZoom mode="section" intensity={0.9}>
-          <div className="max-w-editorial mx-auto px-page-margin-mobile lg:px-page-margin flex flex-col gap-gutter-xl">
-            <Reveal variant="up">
-              <div className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg border-b border-dark-outline-variant pb-gutter-lg">
-                <div className="flex flex-col gap-gutter-xs">
-                  <span className="font-mono text-label-sm uppercase tracking-wider text-dark-on-surface-variant">
-                    Defense Standard
-                  </span>
-                  <h2 className="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface">
-                    {accusedPage.protocolHeading}
-                  </h2>
-                </div>
-                <p className="font-body text-body-md text-dark-on-surface-variant max-w-prose">
-                  {accusedPage.protocolIntro}
-                </p>
-              </div>
-            </Reveal>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
-              {accusedPage.protocol.map((step, idx) => (
-                <Reveal key={step.index} delay={idx * 70} variant="up">
-                  <div className="border-t-2 border-dark-primary pt-gutter-md flex flex-col gap-gutter-sm h-full">
-                    <span className="font-mono text-label-sm uppercase text-dark-accent">
-                      Step {step.index}
-                    </span>
-                    <h3 className="font-headline text-headline-md text-dark-on-surface">
-                      {step.title}
-                    </h3>
-                    <p className="font-body text-body-md text-dark-on-surface-variant">
-                      {step.description}
-                    </p>
-                  </div>
-                </Reveal>
-              ))}
-            </div>
-
-            <div className="pt-gutter-md flex flex-wrap gap-gutter-md">
-              <Link
-                href="/intake"
-                className="group inline-flex items-center justify-center gap-gutter-sm bg-dark-primary text-dark-on-primary border-2 border-dark-primary px-gutter-lg py-gutter-md font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-transparent hover:text-dark-primary editorial-focus-dark"
-              >
-                <span>Request Urgent Defense Counsel</span>
-                <ArrowRight
-                  size={16}
-                  strokeWidth={1.75}
-                  aria-hidden="true"
-                  className="transition-transform duration-150 group-hover:translate-x-1"
-                />
-              </Link>
-              <Link
-                href="/complainant"
-                className="inline-flex items-center justify-center border-2 border-dark-outline-variant text-dark-on-surface px-gutter-lg py-gutter-md font-body text-label-lg uppercase tracking-wider transition-colors duration-state-change hover:border-dark-primary editorial-focus-dark"
-              >
-                Visit Complainant Desk
-              </Link>
-            </div>
-          </div>
-        </ScrollZoom>
-      </section>
+      {/* Official 3-Phase Plan of Action */}
+      <ActionPlanBand
+        eyebrow="Planning • Execution • Closure"
+        heading={accusedPage.planHeading}
+        intro={accusedPage.planIntro}
+        phases={accusedPage.phases}
+        feesNote={accusedPage.feesNote}
+        primaryCtaLabel="Request Consultation"
+        primaryCtaHref="/intake"
+        secondaryCtaLabel="Visit Complainant Desk"
+        secondaryCtaHref="/complainant"
+      />
     </>
   );
 }

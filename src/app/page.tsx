@@ -60,7 +60,7 @@ export default function HomePage() {
                   </h2>
                 </div>
                 <p className="font-body text-body-md text-light-on-surface-variant max-w-prose">
-                  Focused legal representation for both defrauded complainants pursuing recovery and accused persons defending liberty.
+                  Bespoke representation under Adv. Ateet Mhambrey for both cyber fraud recovery (Complainant) and bank-account de-freezing &amp; lien removal (Accused).
                 </p>
               </div>
             </Reveal>
@@ -79,27 +79,27 @@ export default function HomePage() {
                       </span>
                     </div>
                     <h3 className="font-headline text-headline-md text-light-on-surface">
-                      Cyber Fraud Recovery &amp; Victim Advocacy
+                      Cyber Fraud Recovery &amp; Return of Property
                     </h3>
                     <p className="font-body text-body-md text-light-on-surface-variant">
-                      Coordinated administrative, payment-gateway, and court remedies moving swiftly from digital trail preservation to recovery orders.
+                      Pre-court Return of Property petitions under Section 503 BNSS, 2023, post-order bank nodal execution, grievance escalations, and NCRP Money Restoration.
                     </p>
                     <ul className="border-t border-light-outline-variant pt-gutter-md grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm font-mono text-mono-md text-light-on-surface">
                       <li className="flex items-center gap-gutter-xs">
                         <span className="w-1.5 h-1.5 bg-light-primary inline-block shrink-0" aria-hidden="true" />
-                        CPGRAMS Escalation
+                        ROP (Section 503 BNSS)
                       </li>
                       <li className="flex items-center gap-gutter-xs">
                         <span className="w-1.5 h-1.5 bg-light-primary inline-block shrink-0" aria-hidden="true" />
-                        Infibeam Process
+                        IO Say &amp; APP NOC
                       </li>
                       <li className="flex items-center gap-gutter-xs">
                         <span className="w-1.5 h-1.5 bg-light-primary inline-block shrink-0" aria-hidden="true" />
-                        Return of Property (ROP)
+                        CPGRAMS &amp; RBI Portal
                       </li>
                       <li className="flex items-center gap-gutter-xs">
                         <span className="w-1.5 h-1.5 bg-light-primary inline-block shrink-0" aria-hidden="true" />
-                        Cyber FIR &amp; Evidence
+                        NCRP Restoration Module
                       </li>
                     </ul>
                   </div>
@@ -128,27 +128,27 @@ export default function HomePage() {
                       </span>
                     </div>
                     <h3 className="font-headline text-headline-md text-light-on-surface">
-                      Liberty Protection &amp; Criminal Defense
+                      Account De-Freezing &amp; Lien Removal
                     </h3>
                     <p className="font-body text-body-md text-light-on-surface-variant">
-                      Urgent intervention across frozen bank accounts, pre-arrest protection, contested bail hearings, and pre-trial discharge applications.
+                      Planning &amp; recon, tactical execution with police stations, bank nodal officers, and Dy SP / ACP grievance officers, and closure under Section 106 BNSS, 2023.
                     </p>
                     <ul className="border-t border-light-outline-variant pt-gutter-md grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm font-mono text-mono-md text-light-on-surface">
                       <li className="flex items-center gap-gutter-xs">
                         <span className="w-1.5 h-1.5 bg-light-primary inline-block shrink-0" aria-hidden="true" />
-                        Defreeze of Account
+                        De-Freeze (Section 106)
                       </li>
                       <li className="flex items-center gap-gutter-xs">
                         <span className="w-1.5 h-1.5 bg-light-primary inline-block shrink-0" aria-hidden="true" />
-                        Regular &amp; Interim Bail
+                        Dy SP / ACP Liaison
                       </li>
                       <li className="flex items-center gap-gutter-xs">
                         <span className="w-1.5 h-1.5 bg-light-primary inline-block shrink-0" aria-hidden="true" />
-                        Anticipatory Bail (ABA)
+                        CPGRAMS &amp; RBI Portal
                       </li>
                       <li className="flex items-center gap-gutter-xs">
                         <span className="w-1.5 h-1.5 bg-light-primary inline-block shrink-0" aria-hidden="true" />
-                        Discharge Applications
+                        APP &amp; IO Closure NOC
                       </li>
                     </ul>
                   </div>
