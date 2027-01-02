@@ -55,10 +55,10 @@ export function Header() {
           <Image
             src="/images/logo.png"
             alt={`${siteContent.brand.name} — Advocates & Legal Consultants`}
-            width={2010}
-            height={1108}
+            width={1994}
+            height={1092}
             priority
-            className="h-12 sm:h-14 lg:h-[74px] w-auto object-contain block mix-blend-multiply brightness-[1.04] contrast-[1.04]"
+            className="h-12 sm:h-14 lg:h-[74px] w-auto object-contain block"
           />
         </Link>
 
